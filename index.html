@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie interactive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Galerie interactive</h1>
+
+    <div id="gallery-container">
+        <div id="image-display">Hover over an image below to display here.</div>
+
+        <div class="thumbnails">
+            <img src="Mountain view.jfif" alt="Paysage 1" tabindex="0" onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="Ocean sunset.jfif" alt="Paysage 2" tabindex="0" onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="Forest trail.jpg" alt="Paysage 3" tabindex="0" onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="City skyline.jfif" alt="Paysage 4" tabindex="0" onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="Desert dunes.jpg" alt="Paysage 5" tabindex="0" onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+            <img src="Snowy peak.jfif" alt="Paysage 6" tabindex="0" onmouseover="upDate(this)" onmouseout="undo()" onfocus="upDate(this)" onblur="undo()">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
